@@ -1,0 +1,72 @@
+[
+  {
+    "id": "civic-2025-oil",
+    "title": "Honda Civic 2025 Maintenance",
+    "brand": "Honda",
+    "model": "Civic",
+    "content": "Honda Civic 2025 (1.5L Turbo) recommends 0W-20 full synthetic engine oil. Oil change interval: every 10,000 km or 12 months under normal driving. Capacity: approximately 3.7 liters with filter replacement. Use API SP grade oil."
+  },
+  {
+    "id": "civic-2025-tire-pressure",
+    "title": "Honda Civic 2025 Tire Pressure",
+    "brand": "Honda",
+    "model": "Civic",
+    "content": "Recommended tire pressure for Honda Civic 2025: Front 33 PSI, Rear 33 PSI for standard load. Check pressure when tires are cold. Rotate tires every 10,000 km."
+  },
+  {
+    "id": "corolla-2024-oil",
+    "title": "Toyota Corolla 2024 Hybrid Maintenance",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "content": "Toyota Corolla 2024 Hybrid uses 0W-16 or 0W-20 full synthetic oil. Oil change every 10,000 km. Hybrid battery coolant check every 40,000 km at authorized Toyota service center."
+  },
+  {
+    "id": "corolla-2024-brakes",
+    "title": "Toyota Corolla 2024 Brakes",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "content": "Corolla 2024 uses regenerative braking with standard disc brakes. Brake fluid replacement every 2 years. Inspect brake pads every 20,000 km. Typical pad life: 40,000-60,000 km depending on driving style."
+  },
+  {
+    "id": "sportage-2024-oil",
+    "title": "Kia Sportage 2024 Maintenance",
+    "brand": "Kia",
+    "model": "Sportage",
+    "content": "Kia Sportage 2024 1.6L Turbo requires 5W-30 or 0W-30 full synthetic oil. Oil capacity: 4.8L with filter. Change interval: 7,500 km for severe conditions, 10,000 km normal. AWD differential fluid check at 60,000 km."
+  },
+  {
+    "id": "sportage-2024-fuel",
+    "title": "Kia Sportage 2024 Fuel",
+    "brand": "Kia",
+    "model": "Sportage",
+    "content": "Kia Sportage 2024 turbo models require minimum RON 91 petrol. Using lower octane may cause engine knock. Fuel tank capacity: 54 liters. Estimated range: 650-750 km combined."
+  },
+  {
+    "id": "fortuner-2023-service",
+    "title": "Toyota Fortuner 2023 Diesel Service",
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "content": "Fortuner 2023 2.8L Diesel uses 5W-30 diesel engine oil. Oil change every 5,000 km recommended for Pakistani dusty conditions. Diesel filter replacement every 20,000 km. 4WD transfer case oil at 40,000 km."
+  },
+  {
+    "id": "h6-2024-maintenance",
+    "title": "Haval H6 2024 Maintenance Schedule",
+    "brand": "Haval",
+    "model": "H6",
+    "content": "Haval H6 2024 uses 5W-30 synthetic oil, 4.5L capacity. Service interval: 10,000 km. Air filter replacement every 20,000 km in dusty areas. Turbo cooldown recommended after highway driving before engine shutdown."
+  },
+  {
+    "id": "ev-battery-care",
+    "title": "EV Battery Care General",
+    "brand": "General",
+    "model": "Electric",
+    "content": "Electric vehicle battery care: avoid charging to 100% daily, optimal range 20-80% for longevity. Fast DC charging sparingly for battery health. Store at 50% charge if unused for weeks. Cabin precondition while plugged in saves battery."
+  },
+  {
+    "id": "hybrid-battery",
+    "title": "Hybrid Battery Maintenance",
+    "brand": "General",
+    "model": "Hybrid",
+    "content": "Hybrid vehicles: 12V auxiliary battery check every service. Hybrid traction battery typically warranted 8 years. Avoid leaving hybrid unused for months. Keep fuel tank at least quarter full for hybrid system health."
+  }
+]

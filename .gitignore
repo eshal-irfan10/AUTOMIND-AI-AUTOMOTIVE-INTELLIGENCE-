@@ -1,0 +1,18 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/.env
+backend/ai/chroma_db/
+
+# Node
+automind-ai/frontend/node_modules/
+automind-ai/frontend/.next/
+automind-ai/frontend/.env.local
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.cursor/
+*.log

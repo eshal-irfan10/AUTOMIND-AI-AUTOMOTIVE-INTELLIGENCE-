@@ -1,0 +1,21 @@
+{
+  "dataset_rows": 900,
+  "models": {
+    "linear_regression": {
+      "mae_pkr": 575458,
+      "rmse_pkr": 830123,
+      "r2_score": 0.8922
+    },
+    "random_forest": {
+      "mae_pkr": 236895,
+      "rmse_pkr": 399301,
+      "r2_score": 0.9751
+    },
+    "xgboost": {
+      "mae_pkr": 204698,
+      "rmse_pkr": 326271,
+      "r2_score": 0.9833
+    }
+  },
+  "best_model": "xgboost"
+}

@@ -1,0 +1,149 @@
+{
+  "hyundai|tucson|hyundai-tucson": {
+    "title": "Hyundai Tucson",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/2022_Hyundai_Tucson_Preferred%2C_Front_Right%2C_05-24-2021.jpg/330px-2022_Hyundai_Tucson_Preferred%2C_Front_Right%2C_05-24-2021.jpg",
+    "source": "wikipedia"
+  },
+  "toyota|corolla-cross|toyota-corolla-cross": {
+    "title": "Toyota Corolla Cross",
+    "brand": "Toyota",
+    "model": "Corolla Cross",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/2023_Toyota_Corolla_Cross_XLE_4WD_in_Wind_Chill_Pearl%2C_front_left.jpg/330px-2023_Toyota_Corolla_Cross_XLE_4WD_in_Wind_Chill_Pearl%2C_front_left.jpg",
+    "source": "wikipedia"
+  },
+  "kia|sportage-hybrid|kia-sportage-hybrid": {
+    "title": "Kia Sportage Hybrid",
+    "brand": "Kia",
+    "model": "Sportage Hybrid",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Kia_buildings_New_Logo.png/330px-Kia_buildings_New_Logo.png",
+    "source": "wikipedia"
+  },
+  "kia|sorento|kia-sorento": {
+    "title": "Kia Sorento",
+    "brand": "Kia",
+    "model": "Sorento",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/2024_Kia_Sorento_X-Line_SX_Prestige_%28facelift%29%2C_front_12.20.24.jpg/330px-2024_Kia_Sorento_X-Line_SX_Prestige_%28facelift%29%2C_front_12.20.24.jpg",
+    "source": "wikipedia"
+  },
+  "toyota|fortuner|toyota-fortuner": {
+    "title": "Toyota Fortuner",
+    "brand": "Toyota",
+    "model": "Fortuner",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/2015_Toyota_Fortuner_%28New_Zealand%29.jpg/330px-2015_Toyota_Fortuner_%28New_Zealand%29.jpg",
+    "source": "wikipedia"
+  },
+  "bmw|x5-2024|bmw-x5-2024": {
+    "title": "BMW X5 2024",
+    "brand": "BMW",
+    "model": "X5 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_BMW_X5_M50d_Automatic_3.0.jpg/330px-2019_BMW_X5_M50d_Automatic_3.0.jpg",
+    "source": "wikipedia"
+  },
+  "tesla|model-3-2024|tesla-model-3-2024": {
+    "title": "Tesla Model 3 2024",
+    "brand": "Tesla",
+    "model": "Model 3 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/330px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg",
+    "source": "wikipedia"
+  },
+  "toyota|camry-2024|toyota-camry-2024": {
+    "title": "Toyota Camry 2024",
+    "brand": "Toyota",
+    "model": "Camry 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/2018_Toyota_Camry_%28ASV70R%29_Ascent_sedan_%282018-08-27%29_01.jpg/330px-2018_Toyota_Camry_%28ASV70R%29_Ascent_sedan_%282018-08-27%29_01.jpg",
+    "source": "wikipedia"
+  },
+  "hyundai|tucson-2024|hyundai-tucson-2024": {
+    "title": "Hyundai Tucson 2024",
+    "brand": "Hyundai",
+    "model": "Tucson 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/2022_Hyundai_Tucson_Preferred%2C_Front_Right%2C_05-24-2021.jpg/330px-2022_Hyundai_Tucson_Preferred%2C_Front_Right%2C_05-24-2021.jpg",
+    "source": "wikipedia"
+  },
+  "ford|f-150-2024|ford-f-150-2024": {
+    "title": "Ford F-150 2024",
+    "brand": "Ford",
+    "model": "F-150 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/2018_Ford_F-150_XLT_Crew_Cab%2C_front_11.10.19.jpg/330px-2018_Ford_F-150_XLT_Crew_Cab%2C_front_11.10.19.jpg",
+    "source": "wikipedia"
+  },
+  "honda|cr-v-2024|honda-cr-v-2024": {
+    "title": "Honda CR-V 2024",
+    "brand": "Honda",
+    "model": "CR-V 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Honda_CR-V_e-HEV_Elegance_AWD_%28VI%29_%E2%80%93_f_14072024.jpg/330px-Honda_CR-V_e-HEV_Elegance_AWD_%28VI%29_%E2%80%93_f_14072024.jpg",
+    "source": "wikipedia"
+  },
+  "kia|ev6-2024|kia-ev6-2024": {
+    "title": "Kia EV6 2024",
+    "brand": "Kia",
+    "model": "EV6 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/2021_Kia_EV6_GT-Line_S.jpg/330px-2021_Kia_EV6_GT-Line_S.jpg",
+    "source": "wikipedia"
+  },
+  "toyota|rav4-2024|toyota-rav4-2024": {
+    "title": "Toyota RAV4 2024",
+    "brand": "Toyota",
+    "model": "RAV4 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg/330px-2024_Toyota_RAV4_Prime_XSE_Premium_in_Silver_Sky_with_Midnight_Black_roof%2C_front_left.jpg",
+    "source": "wikipedia"
+  },
+  "chevrolet|silverado-2024|chevrolet-silverado-2024": {
+    "title": "Chevrolet Silverado 2024",
+    "brand": "Chevrolet",
+    "model": "Silverado 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/2022_Chevrolet_Silverado_2500HD_High_Country%2C_Front_Left%2C_11-21-2021.jpg/330px-2022_Chevrolet_Silverado_2500HD_High_Country%2C_Front_Left%2C_11-21-2021.jpg",
+    "source": "wikipedia"
+  },
+  "subaru|outback-2024|subaru-outback-2024": {
+    "title": "Subaru Outback 2024",
+    "brand": "Subaru",
+    "model": "Outback 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg/330px-2026_Subaru_Outback_Wilderness%2C_front_left%2C_05-24-2026.jpg",
+    "source": "wikipedia"
+  },
+  "mazda|cx-5-2024|mazda-cx-5-2024": {
+    "title": "Mazda CX-5 2024",
+    "brand": "Mazda",
+    "model": "CX-5 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic%2C_front_right.jpg/330px-2024_Mazda_CX-5_2.5_S_Select_in_Platinum_Quartz_Metallic%2C_front_right.jpg",
+    "source": "wikipedia"
+  },
+  "mercedes-benz|c-class-2024|mercedes-benz-c-class-2024": {
+    "title": "Mercedes-Benz C-Class 2024",
+    "brand": "Mercedes-Benz",
+    "model": "C-Class 2024",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Mercedes-Benz_W206_IMG_6380.jpg/330px-Mercedes-Benz_W206_IMG_6380.jpg",
+    "source": "wikipedia"
+  },
+  "proton|x70|proton-x70": {
+    "title": "Proton X70",
+    "brand": "Proton",
+    "model": "X70",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/2024_Proton_X70_Executive_front_%281%29.jpg/330px-2024_Proton_X70_Executive_front_%281%29.jpg",
+    "source": "wikipedia"
+  },
+  "mg|hs|mg-hs": {
+    "title": "MG HS",
+    "brand": "MG",
+    "model": "HS",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/MG_HS_Hybrid%2B_Luxury_%28II%29_%E2%80%93_f_12032026.jpg/330px-MG_HS_Hybrid%2B_Luxury_%28II%29_%E2%80%93_f_12032026.jpg",
+    "source": "wikipedia"
+  },
+  "toyota|corolla|toyota-corolla": {
+    "title": "Toyota Corolla",
+    "brand": "Toyota",
+    "model": "Corolla",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg/330px-Toyota_Corolla_Hybrid_%28E210%29_IMG_4338.jpg",
+    "source": "wikipedia"
+  },
+  "honda|civic|honda-civic": {
+    "title": "Honda Civic",
+    "brand": "Honda",
+    "model": "Civic",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Honda_Civic_e-HEV_Sport_%28XI%29_%E2%80%93_f_30062024.jpg/330px-Honda_Civic_e-HEV_Sport_%28XI%29_%E2%80%93_f_30062024.jpg",
+    "source": "wikipedia"
+  }
+}

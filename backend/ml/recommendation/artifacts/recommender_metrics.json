@@ -1,0 +1,28 @@
+{
+  "total_vehicles": 15,
+  "algorithm": "KNN + Cosine Similarity",
+  "features": [
+    "price_pkr",
+    "seats",
+    "reliability_score",
+    "fuel_efficiency_score",
+    "family_score",
+    "luxury_score",
+    "resale_score",
+    "city_score",
+    "highway_score",
+    "fuel_type",
+    "body_type"
+  ],
+  "fuel_types": [
+    "Petrol",
+    "Diesel",
+    "Hybrid",
+    "Electric"
+  ],
+  "seat_options": [
+    4,
+    5,
+    7
+  ]
+}

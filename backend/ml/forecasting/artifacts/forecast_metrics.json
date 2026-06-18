@@ -1,0 +1,17 @@
+{
+  "historical_months": 48,
+  "holdout_months": 6,
+  "models": {
+    "prophet": {
+      "label": "Prophet-style Seasonal Regression",
+      "mae": 39,
+      "rmse": 52
+    },
+    "lstm": {
+      "label": "LSTM-style Neural Sequence Model",
+      "mae": 64,
+      "rmse": 84
+    }
+  },
+  "best_model": "prophet"
+}
